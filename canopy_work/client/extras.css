@@ -1,0 +1,3 @@
+.wasteCard{margin-top:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0}
+.facts dt{font-size:13px;color:var(--muted)}.facts dd{margin:0}

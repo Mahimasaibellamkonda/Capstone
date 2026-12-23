@@ -1,0 +1,24 @@
+{
+  "name": "canopyloop", "version": "1.0.0", "private": true, "type": "module",
+  "engines": {"node": ">=22.14"},
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/start.js --dev",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/start.js",
+    "demo": "node demo.cjs",
+    "test": "node --test tests/api.test.js",
+    "test:browser": "node tests/browser.cjs",
+    "typecheck": "tsc --noEmit",
+    "admin": "node --env-file-if-exists=.env scripts/admin.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5.2.9", "@tanstack/react-query": "5.100.11",
+    "bcryptjs": "^3.0.2", "cookie": "1.1.1", "express": "5.2.1", "express-rate-limit": "8.5.2",
+    "helmet": "8.2.0", "jose": "6.2.18", "lucide-react": "1.16.0", "mongoose": "^8.19.1",
+    "react": "19.2.6", "react-dom": "19.2.6", "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.0","tailwindcss":"4.3.0","@types/react": "^19","@types/react-dom":"^19",
+    "@types/three":"^0.180.0","typescript":"^5.9.3","vite": "8.2.2","playwright":"^1.55.0"
+  }
+}
